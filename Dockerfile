@@ -1,7 +1,7 @@
 FROM ubuntu:latest
 
 ARG PYATV_VERSION=0.16.0
-ARG NODE_VERSION=22
+ARG NODE_VERSION=26.14.0
 
 # ensure local python is preferred over distribution python
 ENV PATH=/usr/local/bin:$PATH
